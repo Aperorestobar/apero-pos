@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      // Solo equipos conectados con la cuenta del local.
+      // IMPORTANTE: desactiva la creación de cuentas en Authentication (ver README, paso 4).
+      // Si no, cualquiera podría crearse una cuenta y cumplir esta regla.
+      allow read, write: if request.auth != null;
+    }
+  }
+}

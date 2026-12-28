@@ -1,0 +1,15 @@
+{
+  "firebase": {
+    "apiKey": "",
+    "authDomain": "",
+    "projectId": "",
+    "storageBucket": "",
+    "messagingSenderId": "",
+    "appId": ""
+  },
+  "correo": "correo de la cuenta del local",
+  "contrasena": "contraseña de la cuenta del local",
+  "nombreEquipo": "PC de caja",
+  "puerto": 9100,
+  "impresoras": { "cocina": "", "bar": "", "caja": "" }
+}
